@@ -1,0 +1,8 @@
+CREATE DATABASE latihan_oop;
+USE latihan_oop;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE
+);
